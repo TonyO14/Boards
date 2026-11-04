@@ -1,0 +1,19 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c4c3734a-c9e4-40bd-901a-103ca6dbb91d")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "biggus dickus"
+		(shape input)
+		(at 25.4 25.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "56123081-9b8b-4076-b157-1d6fc75aaeba")
+	)
+)
